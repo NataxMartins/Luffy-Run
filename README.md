@@ -61,4 +61,23 @@ O projeto foi criado com foco em **aprendizado prático**, explorando lógica de
 index.html     → Estrutura do jogo
 style.css      → Estilização e animações
 script.js      → Lógica do jogo
-imagens/       → Sprites e assets visuais
+imagens/       → Sprites e assets visuais text
+
+```
+
+
+## ▶️ Como Executar o Projeto
+
+Clone o repositório:
+
+```text
+git clone https://github.com/seu-usuario/seu-repositorio.git
+```
+
+Abra o arquivo index.html no navegador
+(ou utilize um servidor local como Live Server)
+
+📌 Status do Projeto
+
+🟡 Em desenvolvimento
+Projeto em fase inicial.
